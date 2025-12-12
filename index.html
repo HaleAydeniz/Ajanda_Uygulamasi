@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Tabanlı Öğrenci Ajandası</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/main.min.css' rel='stylesheet' />
+</head>
+<body>
+
+    <header>
+        <h1>🎓 Web Tabanlı Öğrenci Ajandası</h1>
+    </header>
+
+    <main>
+        <section class="gorev-formu-alani">
+            <h2>Yeni Görev Ekle</h2>
+            <form id="gorevFormu">
+                <input type="text" id="gorevAdi" placeholder="Görev Adı (Ödev, Sınav, Ders)" required>
+                <input type="date" id="gorevTarihi" required>
+                
+                <select id="gorevTuru">
+                    <option value="Odev">Ödev</option>
+                    <option value="Sinav">Sınav</option>
+                    <option value="Ders">Ders</option>
+                    <option value="Diger">Diğer</option>
+                </select>
+                
+                <textarea id="gorevAciklama" placeholder="Açıklama (Opsiyonel)"></textarea>
+                
+                <button type="submit">Ajandaya Kaydet</button>
+            </form>
+        </section>
+
+        <section class="takvim-alani">
+            <h2>Görev Takvimi</h2>
+            <div id='calendar'></div> 
+        </section>
+        
+        <section class="gorev-liste-alani">
+            <h2>Yaklaşan Görevler Listesi</h2>
+            <ul id="gorevListesi">
+                </ul>
+        </section>
+    </main>
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/6.1.10/index.global.min.js'></script> 
+    
+    <script src="script.js"></script>
+</body>
+</html>

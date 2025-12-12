@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4A90E2;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Ana İçerik Düzeni */
+main {
+    display: flex; /* Ana alanları yan yana dizer */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 30px; /* Bölümler arası boşluk */
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Form ve Liste Alanları (Daha küçük) */
+.gorev-formu-alani, .gorev-liste-alani {
+    flex: 1; /* Alandaki oranın eşit olmasını sağlar */
+    min-width: 250px;
+}
+
+/* Takvim Alanı (Daha büyük) */
+.takvim-alani {
+    flex: 2; /* Takvimin formdan iki kat büyük olmasını sağlar */
+}
+
+/* Form Stil Ayarları */
+#gorevFormu input, #gorevFormu select, #gorevFormu textarea, #gorevFormu button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#gorevFormu button {
+    background-color: #5CB85C;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#gorevFormu button:hover {
+    background-color: #449d44;
+}
+
+/* Görev Listesi Stil Ayarları */
+#gorevListesi {
+    list-style: none;
+    padding: 0;
+}
+
+#gorevListesi li {
+    padding: 10px;
+    border-bottom: 1px dashed #eee;
+    margin-bottom: 5px;
+    overflow: auto; /* Butonların kaybolmasını engeller */
+}
+
+.tamamlanmis {
+    text-decoration: line-through;
+    color: gray;
+    background-color: #f9f9f9;
+}
